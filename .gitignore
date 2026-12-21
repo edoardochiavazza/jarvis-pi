@@ -1,0 +1,9 @@
+# Segreti e dati personali: restano in ~/.config/jarvis, mai nel repository
+*.json
+calendar_url
+report.md
+.config/
+# Python
+__pycache__/
+*.pyc
+.venv/

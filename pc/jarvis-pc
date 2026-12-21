@@ -1,0 +1,13 @@
+#!/bin/sh
+# Va sul PC Linux in /usr/local/bin/jarvis-pc. Esegue SOLO questi comandi,
+# richiesti dal Raspberry tramite una chiave SSH limitata (vedi README).
+
+# DA CONFIGURARE: numero della voce "Windows Boot Manager" (sul PC: efibootmgr)
+WINDOWS_ENTRY=0000
+
+case "$SSH_ORIGINAL_COMMAND" in
+  status)  echo "PC acceso, $(uptime -p)" ;;
+  off)     sudo systemctl poweroff ;;
+  windows) sudo efibootmgr --bootnext "$WINDOWS_ENTRY" >/dev/null && sudo systemctl reboot ;;
+  *)       echo "Comando non permesso"; exit 1 ;;
+esac

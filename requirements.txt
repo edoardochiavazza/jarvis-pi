@@ -1,0 +1,5 @@
+feedparser
+icalendar
+recurring-ical-events
+trafilatura
+spotipy

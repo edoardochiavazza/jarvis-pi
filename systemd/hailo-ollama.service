@@ -1,0 +1,12 @@
+[Unit]
+Description=LLM per Jarvis sull'acceleratore Hailo-10H (facoltativo)
+
+[Service]
+Environment=HAILO_OLLAMA_VDEVICE_GROUP_ID=SHARED
+# Percorso di hailo-ollama: controllalo con "which hailo-ollama"
+ExecStart=/usr/bin/hailo-ollama
+Restart=on-failure
+RestartSec=10
+
+[Install]
+WantedBy=default.target

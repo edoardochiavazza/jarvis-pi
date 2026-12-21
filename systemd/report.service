@@ -1,0 +1,6 @@
+[Unit]
+Description=Report del mattino
+
+[Service]
+Type=oneshot
+ExecStart=%h/.venv/bin/python %h/report.py --telegram --llm
