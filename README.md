@@ -58,7 +58,7 @@ Tutti i comandi vanno dati **sul Raspberry**, tranne dove è indicato il PC.
 
 ### 1. File e librerie
 ```bash
-git clone https://github.com/TUO_UTENTE/jarvis-pi.git
+git clone https://github.com/edoardochiavazza/jarvis-pi.git
 cp jarvis-pi/*.py ~/
 sudo apt install -y python3-venv wakeonlan
 python3 -m venv ~/.venv
